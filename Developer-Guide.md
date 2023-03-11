@@ -9,6 +9,8 @@
 | Shop.Cart.afterItemUpdate  | CartComponent | CartController |
 | Shop.Cart.beforeItemDelete  | CartComponent | CartController |
 | Shop.Cart.afterItemDelete  | CartComponent | CartController |
+| Shop.Checkout.beforeStep  | CheckoutComponent | CheckoutStepInterface |
+| Shop.Checkout.afterStep  | CheckoutComponent | CheckoutStepInterface |
 | Shop.Payment.beforeConfirm  | PaymentComponent | PaymentController |
 | Shop.Payment.afterConfirm  | PaymentComponent | PaymentController |
 | Shop.Model.Order.beforeSubmit  | ShopOrdersTable | ShopOrdersTable |
