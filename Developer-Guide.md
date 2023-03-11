@@ -1,9 +1,5 @@
-# Developer Guide
 
-
-
-
-## Events
+# Events
 
 | Event | Emitter | Subject |
 | ----  | ---- | ---- |
